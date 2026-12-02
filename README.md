@@ -23,4 +23,9 @@
 
 ## How to run
 npm install
+## Note
 npm run dev
+
+## Note
+dummyjson.com simulates add and delete but does not persist changes, so deleted products reappear after refetch.
+
