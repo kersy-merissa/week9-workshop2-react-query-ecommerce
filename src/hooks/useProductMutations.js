@@ -46,13 +46,11 @@ export function useProductMutations() {
     },
   });
 
-  return {
+   return {
     addProduct: addProductMutation.mutate,
-    addProductAsync: addProductMutation.mutateAsync,
     isAdding: addProductMutation.isPending,
     addError: addProductMutation.error,
     deleteProduct: deleteProductMutation.mutate,
-    isDeleting: deleteProductMutation.isPending,
     deleteError: deleteProductMutation.error,
   };
 }
